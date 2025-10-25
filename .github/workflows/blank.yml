@@ -7,7 +7,7 @@ on:
 
 jobs:
   deploy:
-    runs-on:window
+    runs-on:windows-2010
 
 steps:
  - name: Checkout Code
